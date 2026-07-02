@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Amazon 리스팅 용어 설명</title>
+<style>
+body{margin:0;background:#f4f4f7;font-family:'Apple SD Gothic Neo',-apple-system,'Malgun Gothic',sans-serif;color:#2c3e50;line-height:1.6}
+.wrap{max-width:760px;margin:0 auto;padding:32px 24px}
+h1{font-size:22px;margin:0 0 4px}
+.sub{color:#888;font-size:13px;margin-bottom:24px}
+h2{font-size:15px;margin:26px 0 6px;padding-bottom:4px;border-bottom:2px solid #34495e}
+dt{font-weight:700;margin-top:12px}
+dd{margin:2px 0 0;color:#444;font-size:14px}
+.tag{display:inline-block;font-size:12px;font-weight:600;padding:1px 7px;border-radius:3px;margin-right:4px}
+.g{background:#e8f8f0;color:#27ae60}.o{background:#fff5ec;color:#e67e22}.r{background:#fdecea;color:#c0392b}
+.foot{margin-top:32px;color:#aaa;font-size:12px;border-top:1px solid #ddd;padding-top:12px}
+</style></head>
+<body><div class="wrap">
+<h1>Thinkware 리스팅 모니터 — 용어 설명</h1>
+<div class="sub">일일 리스팅 모니터 이메일에서 쓰는 용어 정의입니다. (정의만 수록 · 실제 판매/가격 데이터 없음)</div>
+
+<h2>판매 상태</h2>
+<dl>
+<dt><span class="tag g">판매가능</span></dt>
+<dd>리스팅이 활성이고 구매 버튼(BuyBox)을 팅크웨어가 점유 중 — 고객이 정상 구매 가능.</dd>
+<dt><span class="tag r">판매불가</span></dt>
+<dd>리스팅 비활성(활성 SKU 0) 또는 구매 버튼 미노출(억제). 고객이 살 수 없는 상태.</dd>
+<dt><span class="tag o">판매제약</span></dt>
+<dd>리스팅은 활성이나 구매 버튼을 경쟁 셀러가 점유(비점유) — 팅크웨어 매출로 이어지지 않음.</dd>
+</dl>
+
+<h2>BuyBox (구매 버튼)</h2>
+<dl>
+<dt>BuyBox</dt>
+<dd>Amazon 상품 페이지의 "장바구니/바로구매" 버튼. 여러 셀러가 같은 상품을 팔 때 한 셀러만 이 버튼을 차지하며, 대부분의 매출이 여기서 발생.</dd>
+<dt>억제(suppressed)</dt>
+<dd>가격·재고·리스팅 문제로 <b>아무 셀러도</b> 버튼을 못 갖는 상태 → 페이지에서 구매 버튼 자체가 사라짐(🚨 중대).</dd>
+<dt>비점유(lost)</dt>
+<dd>버튼은 있으나 <b>경쟁 셀러가</b> 차지 → 팅크웨어가 아닌 남이 판매.</dd>
+<dt>BuyBox % (오늘)</dt>
+<dd>최근월 기준 팅크웨어의 BuyBox 점유율. 낮을수록 남에게 매출을 뺏기는 중.</dd>
+<dt>BuyBox 추이 (막대)</dt>
+<dd>최근 며칠간 BuyBox 점유율을 세로 막대로 표시(왼→오 = 과거→오늘, 높이 = 0~100%). 데이터가 쌓일수록 상승/하락 흐름이 드러남. 기간이 짧으면 평탄하게 보일 수 있음.</dd>
+</dl>
+
+<h2>Amazon 오류 (리스팅 오류)</h2>
+<dl>
+<dt>⚠ N건</dt>
+<dd>Amazon이 해당 리스팅에 표시한 <b>오류(error) 건수</b> — 이미지·속성·규정 등 리스팅 자체 품질 문제. 옆 막대는 최근 추이.</dd>
+<dt>판매제약과의 차이</dt>
+<dd><b>별개의 축</b>입니다. Amazon 오류 = 리스팅 품질/규정, 판매제약 = BuyBox(가격·경쟁). 오류가 있어도 판매가능할 수 있고, 오류 0이어도 제약일 수 있음. 그래서 두 표시가 항상 같이 뜨지 않음.</dd>
+</dl>
+
+<h2>기타</h2>
+<dl>
+<dt>⛔ N일째 (연속 판매불가)</dt>
+<dd>해당 제품이 며칠 연속 판매불가 상태인지. 길수록 방치 위험.</dd>
+<dt>Best Buy parity (가격 정합성)</dt>
+<dd>오프라인/타 채널(Best Buy) 실거래가와 Amazon 가격의 정합성 비교. 채널 간 가격이 어긋나면 표시.</dd>
+<dt>활성 SKU</dt>
+<dd>한 제품(ASIN) 아래 실제 판매 중인 SKU 수 / 전체 SKU 수. 구 SKU가 비활성이어도 활성 SKU가 1개 이상이면 구매가능.</dd>
+<dt>핵심 8개 제품</dt>
+<dd>중점 관리하는 US/CA 핵심 제품. 상단에 강조 표시.</dd>
+</dl>
+
+</div></body></html>
